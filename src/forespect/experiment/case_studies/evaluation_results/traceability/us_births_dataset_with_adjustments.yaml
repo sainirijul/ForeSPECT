@@ -1,0 +1,168 @@
+TimeSeriesProfile:
+  id: ts-us_births_dataset-001
+  name: Us_Births_Dataset Time Series
+  description: This dataset contains a single very long daily time series representing
+    the number of births in US from 01/01/1969 to 31/12/1988. It was extracted from
+    R mosaicData package. The length of this time series is 7305.
+  sourceSystem: 'Pruim, R., Kaplan, D., Horton, N., 2020. mosaicData: project mosaic
+    data sets. R package version 0.18.0. https://CRAN.R-project.org/package=mosaicData'
+  granularity: DAILY
+  seriesType: UNIVARIATE
+  dataLocation: src/forespect/validation/case_studies/raw_data/us_births_dataset.tsf
+  variables:
+  - id: us_births_dataset__T1
+    name: T1
+    role: TARGET
+    dataType: numeric
+    startDate: '1969-01-01T00:00:00Z'
+    endDate: '1988-12-31T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  createdAt: '2025-08-25T23:51:40.446617Z'
+ForecastingModel:
+  id: model-us_births_dataset-001
+  name: ARIMA Model
+  method: ARIMA
+  parameters:
+  - auto_arima=True
+  createdAt: '2025-08-30T23:51:40.446617Z'
+Scenario:
+  id: scenario-us_births_dataset-001
+  name: Us_Births_Dataset Forecast Scenario
+  createdAt: '2025-08-25T23:51:40.446617Z'
+  updatedAt: '2025-09-04T23:52:03.502340'
+  horizon:
+  - horizonType: TRAINING
+    startDate: 1969-01-01T00:00:00+00:00Z
+    endDate: 1988-12-30T00:00:00+00:00Z
+  - horizonType: VALIDATION
+    startDate: 1988-12-31T00:00:00+00:00Z
+    endDate: 1988-12-31T00:00:00+00:00Z
+  - horizonType: TEST
+    startDate: 1989-01-01T00:00:00+00:00Z
+    endDate: 1988-12-31T00:00:00+00:00Z
+  confidenceLevel: 0.95
+  baseTimeSeries: ts-us_births_dataset-001
+  forecastingModel: model-us_births_dataset-001
+  variables:
+  - us_births_dataset__T1
+  adjustments:
+  - id: adj-47fc4bc7
+    name: Replacement Adjustment
+    adjustmentType: REPLACEMENT
+    forecastIndex: 6
+    value: 10667.906271516304
+    percentage: 3.006369060057512
+    formula: value = 10667.9063
+    rationale: 'Business rule adjustment: replacement'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:52:03.496898'
+    isReversible: false
+    isAuditable: true
+    traceId: c6a42862-116f-4ecd-a9f2-b5be8a2c6cd9
+    parentTraceId: null
+    lineageDepth: 0
+    timeRange:
+      startDate: '2025-09-04T23:52:03.496898'
+      endDate: '2025-09-04T23:52:03.496898'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 311.3561194607373
+      impactDirection: POSITIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_us_births_dataset__T1_6
+        timestamp: '2025-09-04T23:52:03.496898'
+        value: 10667.906271516304
+        isAnomalous: false
+  - id: adj-81461be6
+    name: Replacement Adjustment
+    adjustmentType: REPLACEMENT
+    forecastIndex: 1
+    value: 10868.284356426751
+    percentage: 4.95096353898572
+    formula: value = 10868.2844
+    rationale: 'Business rule adjustment: replacement'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:52:03.496898'
+    isReversible: false
+    isAuditable: true
+    traceId: 2cd59e4d-3e5c-4f55-b082-769cac5c1edd
+    parentTraceId: c6a42862-116f-4ecd-a9f2-b5be8a2c6cd9
+    lineageDepth: 1
+    timeRange:
+      startDate: '2025-09-04T23:52:03.496898'
+      endDate: '2025-09-04T23:52:03.496898'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 512.7011488561475
+      impactDirection: POSITIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_us_births_dataset__T1_1
+        timestamp: '2025-09-04T23:52:03.496898'
+        value: 10868.284356426751
+        isAnomalous: false
+  - id: adj-fb84c7d5
+    name: Multiplicative Adjustment
+    adjustmentType: MULTIPLICATIVE
+    forecastIndex: 8
+    value: 10409.035288850688
+    percentage: 0.5030286401666251
+    formula: value * 1.0050
+    rationale: 'Business rule adjustment: multiplicative'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:52:03.496898'
+    isReversible: true
+    isAuditable: true
+    traceId: ff36691f-86d2-42b0-9331-ff4dc4a87a4a
+    parentTraceId: 2cd59e4d-3e5c-4f55-b082-769cac5c1edd
+    lineageDepth: 2
+    timeRange:
+      startDate: '2025-09-04T23:52:03.496898'
+      endDate: '2025-09-04T23:52:03.496898'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 52.09835900113649
+      impactDirection: POSITIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_us_births_dataset__T1_8
+        timestamp: '2025-09-04T23:52:03.496898'
+        value: 10409.035288850688
+        isAnomalous: false
+  - id: adj-b9f02589
+    name: Multiplicative Adjustment
+    adjustmentType: MULTIPLICATIVE
+    forecastIndex: 6
+    value: 10272.94701781153
+    percentage: -3.702312746778902
+    formula: value * 0.9630
+    rationale: 'Business rule adjustment: multiplicative'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:52:03.496898'
+    isReversible: true
+    isAuditable: true
+    traceId: bfbbccfd-f7f2-4545-acff-11b08062889d
+    parentTraceId: ff36691f-86d2-42b0-9331-ff4dc4a87a4a
+    lineageDepth: 3
+    timeRange:
+      startDate: '2025-09-04T23:52:03.496898'
+      endDate: '2025-09-04T23:52:03.496898'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 394.9592537047738
+      impactDirection: NEGATIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_us_births_dataset__T1_6
+        timestamp: '2025-09-04T23:52:03.496898'
+        value: 10272.94701781153
+        isAnomalous: false
+  status: ADJUSTED
+  traceabilityMetrics:
+    totalAdjustments: 4
+    maxLineageDepth: 3
+    reversibleAdjustments: 2
+    auditableAdjustments: 4

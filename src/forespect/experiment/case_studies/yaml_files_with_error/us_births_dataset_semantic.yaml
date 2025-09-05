@@ -1,0 +1,51 @@
+TimeSeriesProfile:
+  id: ts-us_births_dataset-001
+  name: Us_Births_Dataset Time Series
+  description: This dataset contains a single very long daily time series representing
+    the number of births in US from 01/01/1969 to 31/12/1988. It was extracted from
+    R mosaicData package. The length of this time series is 7305.
+  sourceSystem: 'Pruim, R., Kaplan, D., Horton, N., 2020. mosaicData: project mosaic
+    data sets. R package version 0.18.0. https://CRAN.R-project.org/package=mosaicData'
+  granularity: DAILY
+  seriesType: UNIVARIATE
+  dataLocation: src/forespect/validation/case_studies/raw_data/us_births_dataset.tsf
+  variables:
+  - id: us_births_dataset__T1
+    name: T1
+    role: TARGET
+    dataType: numeric
+    startDate: '1969-01-01T00:00:00Z'
+    endDate: 1968-12-02T00:00:00+00:00Z
+    hasGaps: false
+    gapPercentage: 150.0
+    dataQualityScore: -0.3
+  createdAt: '2025-08-25T23:51:49.194652Z'
+ForecastingModel:
+  id: model-us_births_dataset-001
+  name: ARIMA Model
+  method: ARIMA
+  parameters:
+  - auto_arima=True
+  createdAt: '2025-08-30T23:51:49.194652Z'
+Scenario:
+  id: scenario-us_births_dataset-001
+  name: Us_Births_Dataset Forecast Scenario
+  createdAt: '2025-08-25T23:51:49.194652Z'
+  updatedAt: '2025-09-04T23:51:49.194652Z'
+  horizon:
+  - horizonType: TRAINING
+    startDate: 1969-01-01T00:00:00+00:00Z
+    endDate: 1988-12-30T00:00:00+00:00Z
+  - horizonType: VALIDATION
+    startDate: 1988-12-31T00:00:00+00:00Z
+    endDate: 1988-12-31T00:00:00+00:00Z
+  - horizonType: TEST
+    startDate: 1989-01-01T00:00:00+00:00Z
+    endDate: 1988-12-31T00:00:00+00:00Z
+  confidenceLevel: 1.2
+  baseTimeSeries: ts-us_births_dataset-001
+  forecastingModel: model-us_births_dataset-001
+  variables:
+  - us_births_dataset__T1
+  adjustments: []
+  status: DRAFT

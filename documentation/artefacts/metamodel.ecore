@@ -1,0 +1,154 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ecore:EPackage xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" nsURI="http://forecasting.metamodel/1.0" nsPrefix="fc" name="forecasting" xmi:version="2.0">
+  <eClassifiers xsi:type="ecore:EEnum" name="VariableRole">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="TARGET"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="PREDICTOR" value="1"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="EXOGENOUS" value="2"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="ModelScope">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="LOCAL"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="GLOBAL" value="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="SeriesType">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="UNIVARIATE"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="MULTIVARIATE" value="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="ForecastingMethod">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="ARIMA"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="EXPONENTIAL_SMOOTHING" value="1"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="LINEAR_REGRESSION" value="2"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="NEURAL_NETWORK" value="3"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="RANDOM_FOREST" value="4"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="SEASONAL_DECOMPOSITION" value="5"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="PROPHET" value="6"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="VECTOR_AUTOREGRESSIVE" value="7"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="ENSEMBLE" value="8"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="CUSTOM" value="9"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="AdjustmentType">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="MULTIPLICATIVE"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="ADDITIVE" value="1"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="REPLACEMENT" value="2"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="SMOOTHING" value="3"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="SEASONAL" value="4"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="TREND" value="5"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="OUTLIER_REMOVAL" value="6"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="BUSINESS_RULE" value="7"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="Granularity">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="DAILY"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="WEEKLY" value="1"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="MONTHLY" value="2"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="QUARTERLY" value="3"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="YEARLY" value="4"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="HOURLY" value="5"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="CUSTOM" value="6"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="ScenarioStatus">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="DRAFT"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="VALIDATED" value="1"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="EXECUTED" value="2"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="ARCHIVED" value="3"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="FAILED" value="4"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="Horizon">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="TRAINING"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="VALIDATION" value="1"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="TESTING" value="2"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="AdjustmentImpactDirection">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="POSITIVE"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="NEGATIVE" value="1"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="NEUTRAL" value="2"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" abstract="true" name="Entity">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="description" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="createdAt" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDate"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="updatedAt" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDate"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="version" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="tags" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Traceable">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="traceID" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="parentTraceID" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="depthLevel" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="createdAt" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDate"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Validatable"/>
+  <eClassifiers xsi:type="ecore:EClass" name="TimeSeriesProfile" eSuperTypes="#//Entity">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="sourceSystem" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="granularity" eType="#//Granularity"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="seriesType" eType="#//SeriesType"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="dataLocation" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="variables" containment="true" eType=""/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="DataPoint">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDate"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="isAnomalous" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ForecastingModel" eSuperTypes="#//Entity">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="scope" eType="#//ModelScope"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="method" eType="#//ForecastingMethod"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="hyperparameters" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Adjustment" eSuperTypes="#//Entity #//Traceable">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="adjustmentType" eType="#//AdjustmentType"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="forecastIndex" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="originalValue" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="adjustedValue" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="adjustmentFactor" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="impactDirection" eType="#//AdjustmentImpactDirection"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="rationale" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="appliedBy" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="appliedAt" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDate"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="isReversible" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="variables" eType=""/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="traceabilityNode" containment="true" eType="#//TraceabilityNode"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="timeRange" containment="true" eType="#//TimeRange"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="dependencies" eType="#//Adjustment"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="TraceabilityNode" eSuperTypes="#//Traceable">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="childrenTraceIDs" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="nodeType" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="isReversible" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="TimeRange">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="startDate" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDate"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="endDate" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDate"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="specificDates" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDate"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="daysOfWeek" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="monthsOfYear" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="pattern" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Scenario" eSuperTypes="#//Entity">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="status" eType="#//ScenarioStatus"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="priority" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="owner" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="confidenceLevel" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="resultsLocation" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="horizon" eType=""/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="forecastingResults" containment="true" eType="#//ForecastingResults"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="variables" eType=""/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="baseTimeSeries" eType="#//TimeSeriesProfile"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="forecastingModel" eType="#//ForecastingModel"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="adjustments" containment="true" eType="#//Adjustment"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="dependencies" eType="#//Scenario"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ForecastingResults" eSuperTypes="#//Entity">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="executionTime" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDate"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="executionDuration" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="confidenceLevel" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="forecastPoints" containment="true" eType="#//ForecastPoint"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ForecastPoint">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDate"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="predictedValue" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="lowerBound" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="upperBound" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="confidence" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"/>
+  </eClassifiers>
+</ecore:EPackage>

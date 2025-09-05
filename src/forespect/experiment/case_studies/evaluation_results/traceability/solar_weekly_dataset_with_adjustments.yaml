@@ -1,0 +1,1726 @@
+TimeSeriesProfile:
+  id: ts-solar_weekly_dataset-001
+  name: Solar_Weekly_Dataset Time Series
+  description: The original solar dataset contains approximately 6000 simulated time
+    series representing 5-minute solar power and hourly day-ahead forecasts of photovoltaic
+    (PV) power plants in United States in 2006. This file contains the aggregated
+    version of a subset of the original dataset. This contains 137 time series representing
+    the weekly solar power production in Alabama state in 2006.
+  sourceSystem: 'National Renewable Energy Laboratory, 2020. Solar power data for
+    integration studies. Accessed:  2020-04-30. URL https://www.nrel.gov/grid/solar-power-data.html'
+  granularity: WEEKLY
+  seriesType: MULTIVARIATE
+  dataLocation: src/forespect/validation/case_studies/raw_data/solar_weekly_dataset.tsf
+  variables:
+  - id: solar_weekly_dataset__T1
+    name: T1
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T2
+    name: T2
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T3
+    name: T3
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T4
+    name: T4
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T5
+    name: T5
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T6
+    name: T6
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T7
+    name: T7
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T8
+    name: T8
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T9
+    name: T9
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T10
+    name: T10
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T11
+    name: T11
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T12
+    name: T12
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T13
+    name: T13
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T14
+    name: T14
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T15
+    name: T15
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T16
+    name: T16
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T17
+    name: T17
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T18
+    name: T18
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T19
+    name: T19
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T20
+    name: T20
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T21
+    name: T21
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T22
+    name: T22
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T23
+    name: T23
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T24
+    name: T24
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T25
+    name: T25
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T26
+    name: T26
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T27
+    name: T27
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T28
+    name: T28
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T29
+    name: T29
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T30
+    name: T30
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T31
+    name: T31
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T32
+    name: T32
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T33
+    name: T33
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T34
+    name: T34
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T35
+    name: T35
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T36
+    name: T36
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T37
+    name: T37
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T38
+    name: T38
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T39
+    name: T39
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T40
+    name: T40
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T41
+    name: T41
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T42
+    name: T42
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T43
+    name: T43
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T44
+    name: T44
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T45
+    name: T45
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T46
+    name: T46
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T47
+    name: T47
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T48
+    name: T48
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T49
+    name: T49
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T50
+    name: T50
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T51
+    name: T51
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T52
+    name: T52
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T53
+    name: T53
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T54
+    name: T54
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T55
+    name: T55
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T56
+    name: T56
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T57
+    name: T57
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T58
+    name: T58
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T59
+    name: T59
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T60
+    name: T60
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T61
+    name: T61
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T62
+    name: T62
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T63
+    name: T63
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T64
+    name: T64
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T65
+    name: T65
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T66
+    name: T66
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T67
+    name: T67
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T68
+    name: T68
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T69
+    name: T69
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T70
+    name: T70
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T71
+    name: T71
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T72
+    name: T72
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T73
+    name: T73
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T74
+    name: T74
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T75
+    name: T75
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T76
+    name: T76
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T77
+    name: T77
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T78
+    name: T78
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T79
+    name: T79
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T80
+    name: T80
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T81
+    name: T81
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T82
+    name: T82
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T83
+    name: T83
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T84
+    name: T84
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T85
+    name: T85
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T86
+    name: T86
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T87
+    name: T87
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T88
+    name: T88
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T89
+    name: T89
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T90
+    name: T90
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T91
+    name: T91
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T92
+    name: T92
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T93
+    name: T93
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T94
+    name: T94
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T95
+    name: T95
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T96
+    name: T96
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T97
+    name: T97
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T98
+    name: T98
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T99
+    name: T99
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T100
+    name: T100
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T101
+    name: T101
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T102
+    name: T102
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T103
+    name: T103
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T104
+    name: T104
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T105
+    name: T105
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T106
+    name: T106
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T107
+    name: T107
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T108
+    name: T108
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T109
+    name: T109
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T110
+    name: T110
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T111
+    name: T111
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T112
+    name: T112
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T113
+    name: T113
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T114
+    name: T114
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T115
+    name: T115
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T116
+    name: T116
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T117
+    name: T117
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T118
+    name: T118
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T119
+    name: T119
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T120
+    name: T120
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T121
+    name: T121
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T122
+    name: T122
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T123
+    name: T123
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T124
+    name: T124
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T125
+    name: T125
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T126
+    name: T126
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T127
+    name: T127
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T128
+    name: T128
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T129
+    name: T129
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T130
+    name: T130
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T131
+    name: T131
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T132
+    name: T132
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T133
+    name: T133
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T134
+    name: T134
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T135
+    name: T135
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T136
+    name: T136
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: solar_weekly_dataset__T137
+    name: T137
+    role: TARGET
+    dataType: numeric
+    startDate: '2006-01-01T00:00:00Z'
+    endDate: '2006-12-24T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  createdAt: '2025-08-25T23:51:39.016084Z'
+ForecastingModel:
+  id: model-solar_weekly_dataset-001
+  name: NEURAL_NETWORK Model
+  method: NEURAL_NETWORK
+  parameters:
+  - layers=3
+  createdAt: '2025-08-30T23:51:39.016084Z'
+Scenario:
+  id: scenario-solar_weekly_dataset-001
+  name: Solar_Weekly_Dataset Forecast Scenario
+  createdAt: '2025-08-25T23:51:39.016084Z'
+  updatedAt: '2025-09-04T23:51:56.739816'
+  horizon:
+  - horizonType: TRAINING
+    startDate: 2006-01-01T00:00:00+00:00Z
+    endDate: 2006-12-22T00:00:00+00:00Z
+  - horizonType: VALIDATION
+    startDate: 2006-12-23T00:00:00+00:00Z
+    endDate: 2006-12-23T00:00:00+00:00Z
+  - horizonType: TEST
+    startDate: 2006-12-24T00:00:00+00:00Z
+    endDate: 2006-12-24T00:00:00+00:00Z
+  confidenceLevel: 0.95
+  baseTimeSeries: ts-solar_weekly_dataset-001
+  forecastingModel: model-solar_weekly_dataset-001
+  variables:
+  - solar_weekly_dataset__T1
+  - solar_weekly_dataset__T2
+  - solar_weekly_dataset__T3
+  - solar_weekly_dataset__T4
+  - solar_weekly_dataset__T5
+  - solar_weekly_dataset__T6
+  - solar_weekly_dataset__T7
+  - solar_weekly_dataset__T8
+  - solar_weekly_dataset__T9
+  - solar_weekly_dataset__T10
+  - solar_weekly_dataset__T11
+  - solar_weekly_dataset__T12
+  - solar_weekly_dataset__T13
+  - solar_weekly_dataset__T14
+  - solar_weekly_dataset__T15
+  - solar_weekly_dataset__T16
+  - solar_weekly_dataset__T17
+  - solar_weekly_dataset__T18
+  - solar_weekly_dataset__T19
+  - solar_weekly_dataset__T20
+  - solar_weekly_dataset__T21
+  - solar_weekly_dataset__T22
+  - solar_weekly_dataset__T23
+  - solar_weekly_dataset__T24
+  - solar_weekly_dataset__T25
+  - solar_weekly_dataset__T26
+  - solar_weekly_dataset__T27
+  - solar_weekly_dataset__T28
+  - solar_weekly_dataset__T29
+  - solar_weekly_dataset__T30
+  - solar_weekly_dataset__T31
+  - solar_weekly_dataset__T32
+  - solar_weekly_dataset__T33
+  - solar_weekly_dataset__T34
+  - solar_weekly_dataset__T35
+  - solar_weekly_dataset__T36
+  - solar_weekly_dataset__T37
+  - solar_weekly_dataset__T38
+  - solar_weekly_dataset__T39
+  - solar_weekly_dataset__T40
+  - solar_weekly_dataset__T41
+  - solar_weekly_dataset__T42
+  - solar_weekly_dataset__T43
+  - solar_weekly_dataset__T44
+  - solar_weekly_dataset__T45
+  - solar_weekly_dataset__T46
+  - solar_weekly_dataset__T47
+  - solar_weekly_dataset__T48
+  - solar_weekly_dataset__T49
+  - solar_weekly_dataset__T50
+  - solar_weekly_dataset__T51
+  - solar_weekly_dataset__T52
+  - solar_weekly_dataset__T53
+  - solar_weekly_dataset__T54
+  - solar_weekly_dataset__T55
+  - solar_weekly_dataset__T56
+  - solar_weekly_dataset__T57
+  - solar_weekly_dataset__T58
+  - solar_weekly_dataset__T59
+  - solar_weekly_dataset__T60
+  - solar_weekly_dataset__T61
+  - solar_weekly_dataset__T62
+  - solar_weekly_dataset__T63
+  - solar_weekly_dataset__T64
+  - solar_weekly_dataset__T65
+  - solar_weekly_dataset__T66
+  - solar_weekly_dataset__T67
+  - solar_weekly_dataset__T68
+  - solar_weekly_dataset__T69
+  - solar_weekly_dataset__T70
+  - solar_weekly_dataset__T71
+  - solar_weekly_dataset__T72
+  - solar_weekly_dataset__T73
+  - solar_weekly_dataset__T74
+  - solar_weekly_dataset__T75
+  - solar_weekly_dataset__T76
+  - solar_weekly_dataset__T77
+  - solar_weekly_dataset__T78
+  - solar_weekly_dataset__T79
+  - solar_weekly_dataset__T80
+  - solar_weekly_dataset__T81
+  - solar_weekly_dataset__T82
+  - solar_weekly_dataset__T83
+  - solar_weekly_dataset__T84
+  - solar_weekly_dataset__T85
+  - solar_weekly_dataset__T86
+  - solar_weekly_dataset__T87
+  - solar_weekly_dataset__T88
+  - solar_weekly_dataset__T89
+  - solar_weekly_dataset__T90
+  - solar_weekly_dataset__T91
+  - solar_weekly_dataset__T92
+  - solar_weekly_dataset__T93
+  - solar_weekly_dataset__T94
+  - solar_weekly_dataset__T95
+  - solar_weekly_dataset__T96
+  - solar_weekly_dataset__T97
+  - solar_weekly_dataset__T98
+  - solar_weekly_dataset__T99
+  - solar_weekly_dataset__T100
+  - solar_weekly_dataset__T101
+  - solar_weekly_dataset__T102
+  - solar_weekly_dataset__T103
+  - solar_weekly_dataset__T104
+  - solar_weekly_dataset__T105
+  - solar_weekly_dataset__T106
+  - solar_weekly_dataset__T107
+  - solar_weekly_dataset__T108
+  - solar_weekly_dataset__T109
+  - solar_weekly_dataset__T110
+  - solar_weekly_dataset__T111
+  - solar_weekly_dataset__T112
+  - solar_weekly_dataset__T113
+  - solar_weekly_dataset__T114
+  - solar_weekly_dataset__T115
+  - solar_weekly_dataset__T116
+  - solar_weekly_dataset__T117
+  - solar_weekly_dataset__T118
+  - solar_weekly_dataset__T119
+  - solar_weekly_dataset__T120
+  - solar_weekly_dataset__T121
+  - solar_weekly_dataset__T122
+  - solar_weekly_dataset__T123
+  - solar_weekly_dataset__T124
+  - solar_weekly_dataset__T125
+  - solar_weekly_dataset__T126
+  - solar_weekly_dataset__T127
+  - solar_weekly_dataset__T128
+  - solar_weekly_dataset__T129
+  - solar_weekly_dataset__T130
+  - solar_weekly_dataset__T131
+  - solar_weekly_dataset__T132
+  - solar_weekly_dataset__T133
+  - solar_weekly_dataset__T134
+  - solar_weekly_dataset__T135
+  - solar_weekly_dataset__T136
+  - solar_weekly_dataset__T137
+  adjustments:
+  - id: adj-2c4175ac
+    name: Additive Adjustment
+    adjustmentType: ADDITIVE
+    forecastIndex: 6
+    value: 3125.5157495126477
+    percentage: 5.247737530627039
+    formula: value + 155.8407
+    rationale: 'Business rule adjustment: additive'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:56.712563'
+    isReversible: true
+    isAuditable: true
+    traceId: 363a9f8c-4712-4fc5-9245-9b15655c9e81
+    parentTraceId: null
+    lineageDepth: 0
+    timeRange:
+      startDate: '2025-09-04T23:51:56.712563'
+      endDate: '2025-09-04T23:51:56.712563'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 155.84074951264847
+      impactDirection: POSITIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_solar_weekly_dataset__T90_6
+        timestamp: '2025-09-04T23:51:56.712563'
+        value: 3125.5157495126477
+        isAnomalous: false
+  - id: adj-14791943
+    name: Additive Adjustment
+    adjustmentType: ADDITIVE
+    forecastIndex: 6
+    value: 3192.96292079763
+    percentage: 2.1579533328379252
+    formula: value + 67.4472
+    rationale: 'Business rule adjustment: additive'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:56.712563'
+    isReversible: true
+    isAuditable: true
+    traceId: 9c91cbeb-c071-4814-867d-1cb08fe29472
+    parentTraceId: 363a9f8c-4712-4fc5-9245-9b15655c9e81
+    lineageDepth: 1
+    timeRange:
+      startDate: '2025-09-04T23:51:56.712563'
+      endDate: '2025-09-04T23:51:56.712563'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 67.44717128498223
+      impactDirection: POSITIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_solar_weekly_dataset__T90_6
+        timestamp: '2025-09-04T23:51:56.712563'
+        value: 3192.96292079763
+        isAnomalous: false
+  - id: adj-3277dfa0
+    name: Multiplicative Adjustment
+    adjustmentType: MULTIPLICATIVE
+    forecastIndex: 4
+    value: 2878.765342395902
+    percentage: -3.0612662195054208
+    formula: value * 0.9694
+    rationale: 'Business rule adjustment: multiplicative'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:56.712563'
+    isReversible: true
+    isAuditable: true
+    traceId: da9f26a5-12ea-4981-8650-f168f5ac0d0d
+    parentTraceId: 9c91cbeb-c071-4814-867d-1cb08fe29472
+    lineageDepth: 2
+    timeRange:
+      startDate: '2025-09-04T23:51:56.712563'
+      endDate: '2025-09-04T23:51:56.712563'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 90.90965760409745
+      impactDirection: NEGATIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_solar_weekly_dataset__T90_4
+        timestamp: '2025-09-04T23:51:56.712563'
+        value: 2878.765342395902
+        isAnomalous: false
+  - id: adj-709dd0ef
+    name: Additive Adjustment
+    adjustmentType: ADDITIVE
+    forecastIndex: 4
+    value: 3580.963875544871
+    percentage: 2.888104123032287
+    formula: value + 100.5189
+    rationale: 'Business rule adjustment: additive'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:56.723179'
+    isReversible: true
+    isAuditable: true
+    traceId: 5e93aca1-c780-4dd1-a17a-4dcd8756d291
+    parentTraceId: null
+    lineageDepth: 0
+    timeRange:
+      startDate: '2025-09-04T23:51:56.723179'
+      endDate: '2025-09-04T23:51:56.723179'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 100.51887554487121
+      impactDirection: POSITIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_solar_weekly_dataset__T133_4
+        timestamp: '2025-09-04T23:51:56.723179'
+        value: 3580.963875544871
+        isAnomalous: false
+  - id: adj-d6bcc92c
+    name: Multiplicative Adjustment
+    adjustmentType: MULTIPLICATIVE
+    forecastIndex: 1
+    value: 3681.4646193136323
+    percentage: 5.775687284632647
+    formula: value * 1.0578
+    rationale: 'Business rule adjustment: multiplicative'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:56.723179'
+    isReversible: true
+    isAuditable: true
+    traceId: 4dc89bc7-2fd4-46ff-bbe3-2eab654f1ecc
+    parentTraceId: 5e93aca1-c780-4dd1-a17a-4dcd8756d291
+    lineageDepth: 1
+    timeRange:
+      startDate: '2025-09-04T23:51:56.723179'
+      endDate: '2025-09-04T23:51:56.723179'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 201.01961931363257
+      impactDirection: POSITIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_solar_weekly_dataset__T133_1
+        timestamp: '2025-09-04T23:51:56.723179'
+        value: 3681.4646193136323
+        isAnomalous: false
+  - id: adj-19734a71
+    name: Additive Adjustment
+    adjustmentType: ADDITIVE
+    forecastIndex: 5
+    value: 3343.828614100239
+    percentage: -3.9252562790034196
+    formula: value + -136.6164
+    rationale: 'Business rule adjustment: additive'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:56.723179'
+    isReversible: true
+    isAuditable: true
+    traceId: b4d8e56c-4d75-4862-894e-a61fd10f591e
+    parentTraceId: 4dc89bc7-2fd4-46ff-bbe3-2eab654f1ecc
+    lineageDepth: 2
+    timeRange:
+      startDate: '2025-09-04T23:51:56.723179'
+      endDate: '2025-09-04T23:51:56.723179'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 136.61638589976064
+      impactDirection: NEGATIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_solar_weekly_dataset__T133_5
+        timestamp: '2025-09-04T23:51:56.723179'
+        value: 3343.828614100239
+        isAnomalous: false
+  - id: adj-1d46e98b
+    name: Additive Adjustment
+    adjustmentType: ADDITIVE
+    forecastIndex: 9
+    value: 3533.1612381687573
+    percentage: 1.5146407476273271
+    formula: value + 52.7162
+    rationale: 'Business rule adjustment: additive'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:56.723179'
+    isReversible: true
+    isAuditable: true
+    traceId: a5f09fac-83a8-4de3-bf7c-32932b33783b
+    parentTraceId: b4d8e56c-4d75-4862-894e-a61fd10f591e
+    lineageDepth: 3
+    timeRange:
+      startDate: '2025-09-04T23:51:56.723179'
+      endDate: '2025-09-04T23:51:56.723179'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 52.71623816875763
+      impactDirection: POSITIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_solar_weekly_dataset__T133_9
+        timestamp: '2025-09-04T23:51:56.723179'
+        value: 3533.1612381687573
+        isAnomalous: false
+  - id: adj-9cea88f7
+    name: Multiplicative Adjustment
+    adjustmentType: MULTIPLICATIVE
+    forecastIndex: 9
+    value: 3088.121175900097
+    percentage: -3.505410393693842
+    formula: value * 0.9649
+    rationale: 'Business rule adjustment: multiplicative'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:56.736383'
+    isReversible: true
+    isAuditable: true
+    traceId: 61d1f455-350a-4aaf-b45c-3ad9aec7b39c
+    parentTraceId: null
+    lineageDepth: 0
+    timeRange:
+      startDate: '2025-09-04T23:51:56.736383'
+      endDate: '2025-09-04T23:51:56.736383'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 112.18382409990363
+      impactDirection: NEGATIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_solar_weekly_dataset__T107_9
+        timestamp: '2025-09-04T23:51:56.736383'
+        value: 3088.121175900097
+        isAnomalous: false
+  - id: adj-4b762b62
+    name: Additive Adjustment
+    adjustmentType: ADDITIVE
+    forecastIndex: 7
+    value: 3184.0365562330444
+    percentage: -0.5083404165214356
+    formula: value + -16.2684
+    rationale: 'Business rule adjustment: additive'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:56.736383'
+    isReversible: true
+    isAuditable: true
+    traceId: 29890daf-45ee-4bfc-ab0c-e5af909dda0b
+    parentTraceId: 61d1f455-350a-4aaf-b45c-3ad9aec7b39c
+    lineageDepth: 1
+    timeRange:
+      startDate: '2025-09-04T23:51:56.736383'
+      endDate: '2025-09-04T23:51:56.736383'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 16.268443766956352
+      impactDirection: NEGATIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_solar_weekly_dataset__T107_7
+        timestamp: '2025-09-04T23:51:56.736383'
+        value: 3184.0365562330444
+        isAnomalous: false
+  - id: adj-500a1d25
+    name: Replacement Adjustment
+    adjustmentType: REPLACEMENT
+    forecastIndex: 3
+    value: 3258.1854899173863
+    percentage: 1.8085929284048063
+    formula: value = 3258.1855
+    rationale: 'Business rule adjustment: replacement'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:56.736383'
+    isReversible: false
+    isAuditable: true
+    traceId: ee359204-aa81-4c42-8a44-4bdf9a0541ba
+    parentTraceId: 29890daf-45ee-4bfc-ab0c-e5af909dda0b
+    lineageDepth: 2
+    timeRange:
+      startDate: '2025-09-04T23:51:56.736383'
+      endDate: '2025-09-04T23:51:56.736383'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 57.8804899173856
+      impactDirection: POSITIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_solar_weekly_dataset__T107_3
+        timestamp: '2025-09-04T23:51:56.736383'
+        value: 3258.1854899173863
+        isAnomalous: false
+  - id: adj-4724764f
+    name: Replacement Adjustment
+    adjustmentType: REPLACEMENT
+    forecastIndex: 6
+    value: 3279.3216948223376
+    percentage: 2.4690363831677553
+    formula: value = 3279.3217
+    rationale: 'Business rule adjustment: replacement'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:56.736383'
+    isReversible: false
+    isAuditable: true
+    traceId: b8cd730d-5944-42fc-b570-ebe74ca652ba
+    parentTraceId: ee359204-aa81-4c42-8a44-4bdf9a0541ba
+    lineageDepth: 3
+    timeRange:
+      startDate: '2025-09-04T23:51:56.736383'
+      endDate: '2025-09-04T23:51:56.736383'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 79.01669482233683
+      impactDirection: POSITIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_solar_weekly_dataset__T107_6
+        timestamp: '2025-09-04T23:51:56.736383'
+        value: 3279.3216948223376
+        isAnomalous: false
+  status: ADJUSTED
+  traceabilityMetrics:
+    totalAdjustments: 11
+    maxLineageDepth: 3
+    reversibleAdjustments: 9
+    auditableAdjustments: 11

@@ -1,0 +1,2986 @@
+TimeSeriesProfile:
+  id: ts-covid_deaths_dataset-001
+  name: Covid_Deaths_Dataset Time Series
+  description: This dataset contains 266 daily time series that represent the COVID-19
+    deaths in a set of countries and states from 22/01/2020 to 20/08/2020. It was
+    extracted from the Johns Hopkins repository.
+  sourceSystem: COVID-19 Data Repository by the Center for Systems Science and Engineering
+    (CSSE) at Johns Hopkins University. URL https://github.com/CSSEGISandData/COVID-19
+  granularity: DAILY
+  seriesType: MULTIVARIATE
+  dataLocation: src/forespect/validation/case_studies/raw_data/covid_deaths_dataset.tsf
+  variables:
+  - id: covid_deaths_dataset__T1
+    name: T1
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T2
+    name: T2
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T3
+    name: T3
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T4
+    name: T4
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T5
+    name: T5
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T6
+    name: T6
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T7
+    name: T7
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T8
+    name: T8
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T9
+    name: T9
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T10
+    name: T10
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T11
+    name: T11
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T12
+    name: T12
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T13
+    name: T13
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T14
+    name: T14
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T15
+    name: T15
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T16
+    name: T16
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T17
+    name: T17
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T18
+    name: T18
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T19
+    name: T19
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T20
+    name: T20
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T21
+    name: T21
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T22
+    name: T22
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T23
+    name: T23
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T24
+    name: T24
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T25
+    name: T25
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T26
+    name: T26
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T27
+    name: T27
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T28
+    name: T28
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T29
+    name: T29
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T30
+    name: T30
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T31
+    name: T31
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T32
+    name: T32
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T33
+    name: T33
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T34
+    name: T34
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T35
+    name: T35
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T36
+    name: T36
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T37
+    name: T37
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T38
+    name: T38
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T39
+    name: T39
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T40
+    name: T40
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T41
+    name: T41
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T42
+    name: T42
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T43
+    name: T43
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T44
+    name: T44
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T45
+    name: T45
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T46
+    name: T46
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T47
+    name: T47
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T48
+    name: T48
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T49
+    name: T49
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T50
+    name: T50
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T51
+    name: T51
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T52
+    name: T52
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T53
+    name: T53
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T54
+    name: T54
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T55
+    name: T55
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T56
+    name: T56
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T57
+    name: T57
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T58
+    name: T58
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T59
+    name: T59
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T60
+    name: T60
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T61
+    name: T61
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T62
+    name: T62
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T63
+    name: T63
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T64
+    name: T64
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T65
+    name: T65
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T66
+    name: T66
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T67
+    name: T67
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T68
+    name: T68
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T69
+    name: T69
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T70
+    name: T70
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T71
+    name: T71
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T72
+    name: T72
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T73
+    name: T73
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T74
+    name: T74
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T75
+    name: T75
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T76
+    name: T76
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T77
+    name: T77
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T78
+    name: T78
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T79
+    name: T79
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T80
+    name: T80
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T81
+    name: T81
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T82
+    name: T82
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T83
+    name: T83
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T84
+    name: T84
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T85
+    name: T85
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T86
+    name: T86
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T87
+    name: T87
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T88
+    name: T88
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T89
+    name: T89
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T90
+    name: T90
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T91
+    name: T91
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T92
+    name: T92
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T93
+    name: T93
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T94
+    name: T94
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T95
+    name: T95
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T96
+    name: T96
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T97
+    name: T97
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T98
+    name: T98
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T99
+    name: T99
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T100
+    name: T100
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T101
+    name: T101
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T102
+    name: T102
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T103
+    name: T103
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T104
+    name: T104
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T105
+    name: T105
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T106
+    name: T106
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T107
+    name: T107
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T108
+    name: T108
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T109
+    name: T109
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T110
+    name: T110
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T111
+    name: T111
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T112
+    name: T112
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T113
+    name: T113
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T114
+    name: T114
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T115
+    name: T115
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T116
+    name: T116
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T117
+    name: T117
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T118
+    name: T118
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T119
+    name: T119
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T120
+    name: T120
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T121
+    name: T121
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T122
+    name: T122
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T123
+    name: T123
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T124
+    name: T124
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T125
+    name: T125
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T126
+    name: T126
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T127
+    name: T127
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T128
+    name: T128
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T129
+    name: T129
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T130
+    name: T130
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T131
+    name: T131
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T132
+    name: T132
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T133
+    name: T133
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T134
+    name: T134
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T135
+    name: T135
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T136
+    name: T136
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T137
+    name: T137
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T138
+    name: T138
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T139
+    name: T139
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T140
+    name: T140
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T141
+    name: T141
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T142
+    name: T142
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T143
+    name: T143
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T144
+    name: T144
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T145
+    name: T145
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T146
+    name: T146
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T147
+    name: T147
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T148
+    name: T148
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T149
+    name: T149
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T150
+    name: T150
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T151
+    name: T151
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T152
+    name: T152
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T153
+    name: T153
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T154
+    name: T154
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T155
+    name: T155
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T156
+    name: T156
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T157
+    name: T157
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T158
+    name: T158
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T159
+    name: T159
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T160
+    name: T160
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T161
+    name: T161
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T162
+    name: T162
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T163
+    name: T163
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T164
+    name: T164
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T165
+    name: T165
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T166
+    name: T166
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T167
+    name: T167
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T168
+    name: T168
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T169
+    name: T169
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T170
+    name: T170
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T171
+    name: T171
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T172
+    name: T172
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T173
+    name: T173
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T174
+    name: T174
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T175
+    name: T175
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T176
+    name: T176
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T177
+    name: T177
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T178
+    name: T178
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T179
+    name: T179
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T180
+    name: T180
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T181
+    name: T181
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T182
+    name: T182
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T183
+    name: T183
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T184
+    name: T184
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T185
+    name: T185
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T186
+    name: T186
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T187
+    name: T187
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T188
+    name: T188
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T189
+    name: T189
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T190
+    name: T190
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T191
+    name: T191
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T192
+    name: T192
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T193
+    name: T193
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T194
+    name: T194
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T195
+    name: T195
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T196
+    name: T196
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T197
+    name: T197
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T198
+    name: T198
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T199
+    name: T199
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T200
+    name: T200
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T201
+    name: T201
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T202
+    name: T202
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T203
+    name: T203
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T204
+    name: T204
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T205
+    name: T205
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T206
+    name: T206
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T207
+    name: T207
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T208
+    name: T208
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T209
+    name: T209
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T210
+    name: T210
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T211
+    name: T211
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T212
+    name: T212
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T213
+    name: T213
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T214
+    name: T214
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T215
+    name: T215
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T216
+    name: T216
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T217
+    name: T217
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T218
+    name: T218
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T219
+    name: T219
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T220
+    name: T220
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T221
+    name: T221
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T222
+    name: T222
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T223
+    name: T223
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T224
+    name: T224
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T225
+    name: T225
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T226
+    name: T226
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T227
+    name: T227
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T228
+    name: T228
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T229
+    name: T229
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T230
+    name: T230
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T231
+    name: T231
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T232
+    name: T232
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T233
+    name: T233
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T234
+    name: T234
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T235
+    name: T235
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T236
+    name: T236
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T237
+    name: T237
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T238
+    name: T238
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T239
+    name: T239
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T240
+    name: T240
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T241
+    name: T241
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T242
+    name: T242
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T243
+    name: T243
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T244
+    name: T244
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T245
+    name: T245
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T246
+    name: T246
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T247
+    name: T247
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T248
+    name: T248
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T249
+    name: T249
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T250
+    name: T250
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T251
+    name: T251
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T252
+    name: T252
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T253
+    name: T253
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T254
+    name: T254
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T255
+    name: T255
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T256
+    name: T256
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T257
+    name: T257
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T258
+    name: T258
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T259
+    name: T259
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T260
+    name: T260
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T261
+    name: T261
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T262
+    name: T262
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T263
+    name: T263
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T264
+    name: T264
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T265
+    name: T265
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: covid_deaths_dataset__T266
+    name: T266
+    role: TARGET
+    dataType: numeric
+    startDate: '2020-01-22T00:00:00Z'
+    endDate: '2020-08-20T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  createdAt: '2025-08-25T23:51:37.749275Z'
+ForecastingModel:
+  id: model-covid_deaths_dataset-001
+  name: NEURAL_NETWORK Model
+  method: NEURAL_NETWORK
+  parameters:
+  - layers=3
+  createdAt: '2025-08-30T23:51:37.749275Z'
+Scenario:
+  id: scenario-covid_deaths_dataset-001
+  name: Covid_Deaths_Dataset Forecast Scenario
+  createdAt: '2025-08-25T23:51:37.749275Z'
+  updatedAt: '2025-09-04T23:51:55.493673'
+  horizon:
+  - horizonType: TRAINING
+    startDate: 2020-01-22T00:00:00+00:00Z
+    endDate: 2020-08-19T00:00:00+00:00Z
+  - horizonType: VALIDATION
+    startDate: 2020-08-20T00:00:00+00:00Z
+    endDate: 2020-08-20T00:00:00+00:00Z
+  - horizonType: TEST
+    startDate: 2020-08-21T00:00:00+00:00Z
+    endDate: 2020-08-20T00:00:00+00:00Z
+  confidenceLevel: 0.95
+  baseTimeSeries: ts-covid_deaths_dataset-001
+  forecastingModel: model-covid_deaths_dataset-001
+  variables:
+  - covid_deaths_dataset__T1
+  - covid_deaths_dataset__T2
+  - covid_deaths_dataset__T3
+  - covid_deaths_dataset__T4
+  - covid_deaths_dataset__T5
+  - covid_deaths_dataset__T6
+  - covid_deaths_dataset__T7
+  - covid_deaths_dataset__T8
+  - covid_deaths_dataset__T9
+  - covid_deaths_dataset__T10
+  - covid_deaths_dataset__T11
+  - covid_deaths_dataset__T12
+  - covid_deaths_dataset__T13
+  - covid_deaths_dataset__T14
+  - covid_deaths_dataset__T15
+  - covid_deaths_dataset__T16
+  - covid_deaths_dataset__T17
+  - covid_deaths_dataset__T18
+  - covid_deaths_dataset__T19
+  - covid_deaths_dataset__T20
+  - covid_deaths_dataset__T21
+  - covid_deaths_dataset__T22
+  - covid_deaths_dataset__T23
+  - covid_deaths_dataset__T24
+  - covid_deaths_dataset__T25
+  - covid_deaths_dataset__T26
+  - covid_deaths_dataset__T27
+  - covid_deaths_dataset__T28
+  - covid_deaths_dataset__T29
+  - covid_deaths_dataset__T30
+  - covid_deaths_dataset__T31
+  - covid_deaths_dataset__T32
+  - covid_deaths_dataset__T33
+  - covid_deaths_dataset__T34
+  - covid_deaths_dataset__T35
+  - covid_deaths_dataset__T36
+  - covid_deaths_dataset__T37
+  - covid_deaths_dataset__T38
+  - covid_deaths_dataset__T39
+  - covid_deaths_dataset__T40
+  - covid_deaths_dataset__T41
+  - covid_deaths_dataset__T42
+  - covid_deaths_dataset__T43
+  - covid_deaths_dataset__T44
+  - covid_deaths_dataset__T45
+  - covid_deaths_dataset__T46
+  - covid_deaths_dataset__T47
+  - covid_deaths_dataset__T48
+  - covid_deaths_dataset__T49
+  - covid_deaths_dataset__T50
+  - covid_deaths_dataset__T51
+  - covid_deaths_dataset__T52
+  - covid_deaths_dataset__T53
+  - covid_deaths_dataset__T54
+  - covid_deaths_dataset__T55
+  - covid_deaths_dataset__T56
+  - covid_deaths_dataset__T57
+  - covid_deaths_dataset__T58
+  - covid_deaths_dataset__T59
+  - covid_deaths_dataset__T60
+  - covid_deaths_dataset__T61
+  - covid_deaths_dataset__T62
+  - covid_deaths_dataset__T63
+  - covid_deaths_dataset__T64
+  - covid_deaths_dataset__T65
+  - covid_deaths_dataset__T66
+  - covid_deaths_dataset__T67
+  - covid_deaths_dataset__T68
+  - covid_deaths_dataset__T69
+  - covid_deaths_dataset__T70
+  - covid_deaths_dataset__T71
+  - covid_deaths_dataset__T72
+  - covid_deaths_dataset__T73
+  - covid_deaths_dataset__T74
+  - covid_deaths_dataset__T75
+  - covid_deaths_dataset__T76
+  - covid_deaths_dataset__T77
+  - covid_deaths_dataset__T78
+  - covid_deaths_dataset__T79
+  - covid_deaths_dataset__T80
+  - covid_deaths_dataset__T81
+  - covid_deaths_dataset__T82
+  - covid_deaths_dataset__T83
+  - covid_deaths_dataset__T84
+  - covid_deaths_dataset__T85
+  - covid_deaths_dataset__T86
+  - covid_deaths_dataset__T87
+  - covid_deaths_dataset__T88
+  - covid_deaths_dataset__T89
+  - covid_deaths_dataset__T90
+  - covid_deaths_dataset__T91
+  - covid_deaths_dataset__T92
+  - covid_deaths_dataset__T93
+  - covid_deaths_dataset__T94
+  - covid_deaths_dataset__T95
+  - covid_deaths_dataset__T96
+  - covid_deaths_dataset__T97
+  - covid_deaths_dataset__T98
+  - covid_deaths_dataset__T99
+  - covid_deaths_dataset__T100
+  - covid_deaths_dataset__T101
+  - covid_deaths_dataset__T102
+  - covid_deaths_dataset__T103
+  - covid_deaths_dataset__T104
+  - covid_deaths_dataset__T105
+  - covid_deaths_dataset__T106
+  - covid_deaths_dataset__T107
+  - covid_deaths_dataset__T108
+  - covid_deaths_dataset__T109
+  - covid_deaths_dataset__T110
+  - covid_deaths_dataset__T111
+  - covid_deaths_dataset__T112
+  - covid_deaths_dataset__T113
+  - covid_deaths_dataset__T114
+  - covid_deaths_dataset__T115
+  - covid_deaths_dataset__T116
+  - covid_deaths_dataset__T117
+  - covid_deaths_dataset__T118
+  - covid_deaths_dataset__T119
+  - covid_deaths_dataset__T120
+  - covid_deaths_dataset__T121
+  - covid_deaths_dataset__T122
+  - covid_deaths_dataset__T123
+  - covid_deaths_dataset__T124
+  - covid_deaths_dataset__T125
+  - covid_deaths_dataset__T126
+  - covid_deaths_dataset__T127
+  - covid_deaths_dataset__T128
+  - covid_deaths_dataset__T129
+  - covid_deaths_dataset__T130
+  - covid_deaths_dataset__T131
+  - covid_deaths_dataset__T132
+  - covid_deaths_dataset__T133
+  - covid_deaths_dataset__T134
+  - covid_deaths_dataset__T135
+  - covid_deaths_dataset__T136
+  - covid_deaths_dataset__T137
+  - covid_deaths_dataset__T138
+  - covid_deaths_dataset__T139
+  - covid_deaths_dataset__T140
+  - covid_deaths_dataset__T141
+  - covid_deaths_dataset__T142
+  - covid_deaths_dataset__T143
+  - covid_deaths_dataset__T144
+  - covid_deaths_dataset__T145
+  - covid_deaths_dataset__T146
+  - covid_deaths_dataset__T147
+  - covid_deaths_dataset__T148
+  - covid_deaths_dataset__T149
+  - covid_deaths_dataset__T150
+  - covid_deaths_dataset__T151
+  - covid_deaths_dataset__T152
+  - covid_deaths_dataset__T153
+  - covid_deaths_dataset__T154
+  - covid_deaths_dataset__T155
+  - covid_deaths_dataset__T156
+  - covid_deaths_dataset__T157
+  - covid_deaths_dataset__T158
+  - covid_deaths_dataset__T159
+  - covid_deaths_dataset__T160
+  - covid_deaths_dataset__T161
+  - covid_deaths_dataset__T162
+  - covid_deaths_dataset__T163
+  - covid_deaths_dataset__T164
+  - covid_deaths_dataset__T165
+  - covid_deaths_dataset__T166
+  - covid_deaths_dataset__T167
+  - covid_deaths_dataset__T168
+  - covid_deaths_dataset__T169
+  - covid_deaths_dataset__T170
+  - covid_deaths_dataset__T171
+  - covid_deaths_dataset__T172
+  - covid_deaths_dataset__T173
+  - covid_deaths_dataset__T174
+  - covid_deaths_dataset__T175
+  - covid_deaths_dataset__T176
+  - covid_deaths_dataset__T177
+  - covid_deaths_dataset__T178
+  - covid_deaths_dataset__T179
+  - covid_deaths_dataset__T180
+  - covid_deaths_dataset__T181
+  - covid_deaths_dataset__T182
+  - covid_deaths_dataset__T183
+  - covid_deaths_dataset__T184
+  - covid_deaths_dataset__T185
+  - covid_deaths_dataset__T186
+  - covid_deaths_dataset__T187
+  - covid_deaths_dataset__T188
+  - covid_deaths_dataset__T189
+  - covid_deaths_dataset__T190
+  - covid_deaths_dataset__T191
+  - covid_deaths_dataset__T192
+  - covid_deaths_dataset__T193
+  - covid_deaths_dataset__T194
+  - covid_deaths_dataset__T195
+  - covid_deaths_dataset__T196
+  - covid_deaths_dataset__T197
+  - covid_deaths_dataset__T198
+  - covid_deaths_dataset__T199
+  - covid_deaths_dataset__T200
+  - covid_deaths_dataset__T201
+  - covid_deaths_dataset__T202
+  - covid_deaths_dataset__T203
+  - covid_deaths_dataset__T204
+  - covid_deaths_dataset__T205
+  - covid_deaths_dataset__T206
+  - covid_deaths_dataset__T207
+  - covid_deaths_dataset__T208
+  - covid_deaths_dataset__T209
+  - covid_deaths_dataset__T210
+  - covid_deaths_dataset__T211
+  - covid_deaths_dataset__T212
+  - covid_deaths_dataset__T213
+  - covid_deaths_dataset__T214
+  - covid_deaths_dataset__T215
+  - covid_deaths_dataset__T216
+  - covid_deaths_dataset__T217
+  - covid_deaths_dataset__T218
+  - covid_deaths_dataset__T219
+  - covid_deaths_dataset__T220
+  - covid_deaths_dataset__T221
+  - covid_deaths_dataset__T222
+  - covid_deaths_dataset__T223
+  - covid_deaths_dataset__T224
+  - covid_deaths_dataset__T225
+  - covid_deaths_dataset__T226
+  - covid_deaths_dataset__T227
+  - covid_deaths_dataset__T228
+  - covid_deaths_dataset__T229
+  - covid_deaths_dataset__T230
+  - covid_deaths_dataset__T231
+  - covid_deaths_dataset__T232
+  - covid_deaths_dataset__T233
+  - covid_deaths_dataset__T234
+  - covid_deaths_dataset__T235
+  - covid_deaths_dataset__T236
+  - covid_deaths_dataset__T237
+  - covid_deaths_dataset__T238
+  - covid_deaths_dataset__T239
+  - covid_deaths_dataset__T240
+  - covid_deaths_dataset__T241
+  - covid_deaths_dataset__T242
+  - covid_deaths_dataset__T243
+  - covid_deaths_dataset__T244
+  - covid_deaths_dataset__T245
+  - covid_deaths_dataset__T246
+  - covid_deaths_dataset__T247
+  - covid_deaths_dataset__T248
+  - covid_deaths_dataset__T249
+  - covid_deaths_dataset__T250
+  - covid_deaths_dataset__T251
+  - covid_deaths_dataset__T252
+  - covid_deaths_dataset__T253
+  - covid_deaths_dataset__T254
+  - covid_deaths_dataset__T255
+  - covid_deaths_dataset__T256
+  - covid_deaths_dataset__T257
+  - covid_deaths_dataset__T258
+  - covid_deaths_dataset__T259
+  - covid_deaths_dataset__T260
+  - covid_deaths_dataset__T261
+  - covid_deaths_dataset__T262
+  - covid_deaths_dataset__T263
+  - covid_deaths_dataset__T264
+  - covid_deaths_dataset__T265
+  - covid_deaths_dataset__T266
+  adjustments:
+  - id: adj-be663e03
+    name: Replacement Adjustment
+    adjustmentType: REPLACEMENT
+    forecastIndex: 2
+    value: 63.41918650540572
+    percentage: 1.147027919307364
+    formula: value = 63.4192
+    rationale: 'Business rule adjustment: replacement'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:55.465281'
+    isReversible: false
+    isAuditable: true
+    traceId: 36830fdf-43e6-4f88-a273-a17fee3482c3
+    parentTraceId: null
+    lineageDepth: 0
+    timeRange:
+      startDate: '2025-09-04T23:51:55.465281'
+      endDate: '2025-09-04T23:51:55.465281'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 0.719186505405716
+      impactDirection: POSITIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_covid_deaths_dataset__T241_2
+        timestamp: '2025-09-04T23:51:55.465281'
+        value: 63.41918650540572
+        isAnomalous: false
+  - id: adj-5a2b712d
+    name: Multiplicative Adjustment
+    adjustmentType: MULTIPLICATIVE
+    forecastIndex: 5
+    value: 60.64846858233772
+    percentage: -3.2719799324757326
+    formula: value * 0.9673
+    rationale: 'Business rule adjustment: multiplicative'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:55.465281'
+    isReversible: true
+    isAuditable: true
+    traceId: 585be125-fa37-48fb-82f0-307d53461179
+    parentTraceId: 36830fdf-43e6-4f88-a273-a17fee3482c3
+    lineageDepth: 1
+    timeRange:
+      startDate: '2025-09-04T23:51:55.465281'
+      endDate: '2025-09-04T23:51:55.465281'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 2.0515314176622823
+      impactDirection: NEGATIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_covid_deaths_dataset__T241_5
+        timestamp: '2025-09-04T23:51:55.465281'
+        value: 60.64846858233772
+        isAnomalous: false
+  - id: adj-c73a91c7
+    name: Multiplicative Adjustment
+    adjustmentType: MULTIPLICATIVE
+    forecastIndex: 4
+    value: 0.0
+    percentage: 0
+    formula: value * 0.9083
+    rationale: 'Business rule adjustment: multiplicative'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:55.465281'
+    isReversible: true
+    isAuditable: true
+    traceId: 0d9c80db-86cb-400d-b6ee-085cbe3c4925
+    parentTraceId: null
+    lineageDepth: 0
+    timeRange:
+      startDate: '2025-09-04T23:51:55.465281'
+      endDate: '2025-09-04T23:51:55.465281'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 0.0
+      impactDirection: NEGATIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_covid_deaths_dataset__T50_4
+        timestamp: '2025-09-04T23:51:55.465281'
+        value: 0.0
+        isAnomalous: false
+  - id: adj-c1089a15
+    name: Replacement Adjustment
+    adjustmentType: REPLACEMENT
+    forecastIndex: 0
+    value: 0.0
+    percentage: 0
+    formula: value = 0.0000
+    rationale: 'Business rule adjustment: replacement'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:55.465281'
+    isReversible: false
+    isAuditable: true
+    traceId: 52cec54b-5366-4151-b65e-a5876d10957a
+    parentTraceId: 0d9c80db-86cb-400d-b6ee-085cbe3c4925
+    lineageDepth: 1
+    timeRange:
+      startDate: '2025-09-04T23:51:55.465281'
+      endDate: '2025-09-04T23:51:55.465281'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 0.0
+      impactDirection: NEGATIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_covid_deaths_dataset__T50_0
+        timestamp: '2025-09-04T23:51:55.465281'
+        value: 0.0
+        isAnomalous: false
+  - id: adj-5ec7e5d8
+    name: Multiplicative Adjustment
+    adjustmentType: MULTIPLICATIVE
+    forecastIndex: 2
+    value: 0.0
+    percentage: 0
+    formula: value * 0.9379
+    rationale: 'Business rule adjustment: multiplicative'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:55.465281'
+    isReversible: true
+    isAuditable: true
+    traceId: cceba909-52e2-4416-ad3f-ff84c7b21185
+    parentTraceId: 52cec54b-5366-4151-b65e-a5876d10957a
+    lineageDepth: 2
+    timeRange:
+      startDate: '2025-09-04T23:51:55.465281'
+      endDate: '2025-09-04T23:51:55.465281'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 0.0
+      impactDirection: NEGATIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_covid_deaths_dataset__T50_2
+        timestamp: '2025-09-04T23:51:55.465281'
+        value: 0.0
+        isAnomalous: false
+  - id: adj-ef6089ca
+    name: Replacement Adjustment
+    adjustmentType: REPLACEMENT
+    forecastIndex: 0
+    value: 0.0
+    percentage: 0
+    formula: value = 0.0000
+    rationale: 'Business rule adjustment: replacement'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:55.465281'
+    isReversible: false
+    isAuditable: true
+    traceId: 1006610b-2e92-4c6a-911c-ca80c4790ac7
+    parentTraceId: cceba909-52e2-4416-ad3f-ff84c7b21185
+    lineageDepth: 3
+    timeRange:
+      startDate: '2025-09-04T23:51:55.465281'
+      endDate: '2025-09-04T23:51:55.465281'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 0.0
+      impactDirection: NEGATIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_covid_deaths_dataset__T50_0
+        timestamp: '2025-09-04T23:51:55.465281'
+        value: 0.0
+        isAnomalous: false
+  - id: adj-b3511480
+    name: Replacement Adjustment
+    adjustmentType: REPLACEMENT
+    forecastIndex: 7
+    value: 81.68141905875139
+    percentage: 0.09977825827376385
+    formula: value = 81.6814
+    rationale: 'Business rule adjustment: replacement'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:55.491577'
+    isReversible: false
+    isAuditable: true
+    traceId: 272b6d92-7e61-4fed-a564-dcedafe439f8
+    parentTraceId: null
+    lineageDepth: 0
+    timeRange:
+      startDate: '2025-09-04T23:51:55.491577'
+      endDate: '2025-09-04T23:51:55.491577'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 0.08141905875139344
+      impactDirection: POSITIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_covid_deaths_dataset__T233_7
+        timestamp: '2025-09-04T23:51:55.491577'
+        value: 81.68141905875139
+        isAnomalous: false
+  - id: adj-a6b5e9f5
+    name: Multiplicative Adjustment
+    adjustmentType: MULTIPLICATIVE
+    forecastIndex: 3
+    value: 75.1917259219346
+    percentage: -7.853277056452679
+    formula: value * 0.9215
+    rationale: 'Business rule adjustment: multiplicative'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:55.491577'
+    isReversible: true
+    isAuditable: true
+    traceId: b54e31f4-29f8-4be2-80ae-4e7d2ede3e27
+    parentTraceId: 272b6d92-7e61-4fed-a564-dcedafe439f8
+    lineageDepth: 1
+    timeRange:
+      startDate: '2025-09-04T23:51:55.491577'
+      endDate: '2025-09-04T23:51:55.491577'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 6.408274078065389
+      impactDirection: NEGATIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_covid_deaths_dataset__T233_3
+        timestamp: '2025-09-04T23:51:55.491577'
+        value: 75.1917259219346
+        isAnomalous: false
+  - id: adj-08c78457
+    name: Additive Adjustment
+    adjustmentType: ADDITIVE
+    forecastIndex: 4
+    value: 77.35659362292334
+    percentage: -5.200252913084135
+    formula: value + -4.2434
+    rationale: 'Business rule adjustment: additive'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:55.491577'
+    isReversible: true
+    isAuditable: true
+    traceId: 1431cb34-52ee-4cd2-8ecc-485791ebdfa0
+    parentTraceId: b54e31f4-29f8-4be2-80ae-4e7d2ede3e27
+    lineageDepth: 2
+    timeRange:
+      startDate: '2025-09-04T23:51:55.491577'
+      endDate: '2025-09-04T23:51:55.491577'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 4.243406377076653
+      impactDirection: NEGATIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_covid_deaths_dataset__T233_4
+        timestamp: '2025-09-04T23:51:55.491577'
+        value: 77.35659362292334
+        isAnomalous: false
+  - id: adj-65279963
+    name: Multiplicative Adjustment
+    adjustmentType: MULTIPLICATIVE
+    forecastIndex: 9
+    value: 77.8667979263531
+    percentage: -4.575002541233941
+    formula: value * 0.9542
+    rationale: 'Business rule adjustment: multiplicative'
+    appliedBy: forecast_analyst
+    appliedAt: '2025-09-04T23:51:55.491577'
+    isReversible: true
+    isAuditable: true
+    traceId: 70403b17-e45f-4b56-ac51-bbbbc53f9262
+    parentTraceId: 1431cb34-52ee-4cd2-8ecc-485791ebdfa0
+    lineageDepth: 3
+    timeRange:
+      startDate: '2025-09-04T23:51:55.491577'
+      endDate: '2025-09-04T23:51:55.491577'
+      pattern: single_point
+    adjustmentImpact:
+      impactMagnitude: 3.7332020736468934
+      impactDirection: NEGATIVE
+      affectedPeriods: 1
+      affectedDataPoints:
+      - id: dp_covid_deaths_dataset__T233_9
+        timestamp: '2025-09-04T23:51:55.491577'
+        value: 77.8667979263531
+        isAnomalous: false
+  status: ADJUSTED
+  traceabilityMetrics:
+    totalAdjustments: 10
+    maxLineageDepth: 3
+    reversibleAdjustments: 6
+    auditableAdjustments: 10

@@ -1,0 +1,5838 @@
+TimeSeriesProfile:
+  name: M3_Yearly_Dataset Time Series
+  description: 'This dataset contains 645 yearly time series used in the M3 forecasting
+    competition. The series are belonging to 6 different domains: demographic, micro,
+    macro, industry, finance and other.'
+  sourceSystem: "Makridakis, S., Hibon, M., 2000. The m3-competition: results, conclusions\
+    \ and implications. International journal of forecasting 16 (4), 451\u2013476."
+  granularity: YEARLY
+  seriesType: UNIVARIATE
+  dataLocation: src/forespect/validation/case_studies/raw_data/m3_yearly_dataset.tsf
+  variables:
+  - id: m3_yearly_dataset__T1
+    name: T1
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T2
+    name: T2
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T3
+    name: T3
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T4
+    name: T4
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T5
+    name: T5
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T6
+    name: T6
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T7
+    name: T7
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T8
+    name: T8
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T9
+    name: T9
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T10
+    name: T10
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T11
+    name: T11
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T12
+    name: T12
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T13
+    name: T13
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T14
+    name: T14
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T15
+    name: T15
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T16
+    name: T16
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T17
+    name: T17
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T18
+    name: T18
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T19
+    name: T19
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T20
+    name: T20
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T21
+    name: T21
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T22
+    name: T22
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T23
+    name: T23
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T24
+    name: T24
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T25
+    name: T25
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T26
+    name: T26
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T27
+    name: T27
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T28
+    name: T28
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T29
+    name: T29
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T30
+    name: T30
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T31
+    name: T31
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T32
+    name: T32
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T33
+    name: T33
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T34
+    name: T34
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T35
+    name: T35
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T36
+    name: T36
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T37
+    name: T37
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T38
+    name: T38
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T39
+    name: T39
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T40
+    name: T40
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T41
+    name: T41
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T42
+    name: T42
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T43
+    name: T43
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T44
+    name: T44
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T45
+    name: T45
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T46
+    name: T46
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T47
+    name: T47
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T48
+    name: T48
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T49
+    name: T49
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T50
+    name: T50
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T51
+    name: T51
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T52
+    name: T52
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T53
+    name: T53
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T54
+    name: T54
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T55
+    name: T55
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T56
+    name: T56
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T57
+    name: T57
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T58
+    name: T58
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T59
+    name: T59
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T60
+    name: T60
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T61
+    name: T61
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T62
+    name: T62
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T63
+    name: T63
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T64
+    name: T64
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T65
+    name: T65
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T66
+    name: T66
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T67
+    name: T67
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T68
+    name: T68
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T69
+    name: T69
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T70
+    name: T70
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T71
+    name: T71
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T72
+    name: T72
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T73
+    name: T73
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T74
+    name: T74
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T75
+    name: T75
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T76
+    name: T76
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T77
+    name: T77
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T78
+    name: T78
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T79
+    name: T79
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T80
+    name: T80
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T81
+    name: T81
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T82
+    name: T82
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T83
+    name: T83
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T84
+    name: T84
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T85
+    name: T85
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T86
+    name: T86
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T87
+    name: T87
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T88
+    name: T88
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T89
+    name: T89
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T90
+    name: T90
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T91
+    name: T91
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T92
+    name: T92
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T93
+    name: T93
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T94
+    name: T94
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T95
+    name: T95
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T96
+    name: T96
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T97
+    name: T97
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T98
+    name: T98
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T99
+    name: T99
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T100
+    name: T100
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T101
+    name: T101
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T102
+    name: T102
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T103
+    name: T103
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T104
+    name: T104
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T105
+    name: T105
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T106
+    name: T106
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T107
+    name: T107
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T108
+    name: T108
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T109
+    name: T109
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T110
+    name: T110
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T111
+    name: T111
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T112
+    name: T112
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T113
+    name: T113
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T114
+    name: T114
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T115
+    name: T115
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T116
+    name: T116
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T117
+    name: T117
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T118
+    name: T118
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T119
+    name: T119
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T120
+    name: T120
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T121
+    name: T121
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T122
+    name: T122
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T123
+    name: T123
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T124
+    name: T124
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T125
+    name: T125
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T126
+    name: T126
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T127
+    name: T127
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T128
+    name: T128
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T129
+    name: T129
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T130
+    name: T130
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T131
+    name: T131
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T132
+    name: T132
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T133
+    name: T133
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T134
+    name: T134
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T135
+    name: T135
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T136
+    name: T136
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T137
+    name: T137
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T138
+    name: T138
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T139
+    name: T139
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T140
+    name: T140
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T141
+    name: T141
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T142
+    name: T142
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T143
+    name: T143
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T144
+    name: T144
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T145
+    name: T145
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T146
+    name: T146
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T147
+    name: T147
+    role: TARGET
+    dataType: numeric
+    startDate: '1961-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T148
+    name: T148
+    role: TARGET
+    dataType: numeric
+    startDate: '1961-01-01T00:00:00Z'
+    endDate: '1991-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T149
+    name: T149
+    role: TARGET
+    dataType: numeric
+    startDate: '1961-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T150
+    name: T150
+    role: TARGET
+    dataType: numeric
+    startDate: '1961-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T151
+    name: T151
+    role: TARGET
+    dataType: numeric
+    startDate: '1961-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T152
+    name: T152
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1990-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T153
+    name: T153
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1990-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T154
+    name: T154
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1989-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T155
+    name: T155
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1989-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T156
+    name: T156
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T157
+    name: T157
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T158
+    name: T158
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T159
+    name: T159
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T160
+    name: T160
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T161
+    name: T161
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T162
+    name: T162
+    role: TARGET
+    dataType: numeric
+    startDate: '1972-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T163
+    name: T163
+    role: TARGET
+    dataType: numeric
+    startDate: '1972-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T164
+    name: T164
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T165
+    name: T165
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T166
+    name: T166
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T167
+    name: T167
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T168
+    name: T168
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T169
+    name: T169
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T170
+    name: T170
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T171
+    name: T171
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T172
+    name: T172
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1987-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T173
+    name: T173
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1987-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T174
+    name: T174
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1987-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T175
+    name: T175
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1987-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T176
+    name: T176
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1987-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T177
+    name: T177
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1980-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T178
+    name: T178
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1989-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T179
+    name: T179
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T180
+    name: T180
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T181
+    name: T181
+    role: TARGET
+    dataType: numeric
+    startDate: '1948-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T182
+    name: T182
+    role: TARGET
+    dataType: numeric
+    startDate: '1948-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T183
+    name: T183
+    role: TARGET
+    dataType: numeric
+    startDate: '1961-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T184
+    name: T184
+    role: TARGET
+    dataType: numeric
+    startDate: '1948-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T185
+    name: T185
+    role: TARGET
+    dataType: numeric
+    startDate: '1948-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T186
+    name: T186
+    role: TARGET
+    dataType: numeric
+    startDate: '1948-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T187
+    name: T187
+    role: TARGET
+    dataType: numeric
+    startDate: '1948-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T188
+    name: T188
+    role: TARGET
+    dataType: numeric
+    startDate: '1960-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T189
+    name: T189
+    role: TARGET
+    dataType: numeric
+    startDate: '1960-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T190
+    name: T190
+    role: TARGET
+    dataType: numeric
+    startDate: '1960-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T191
+    name: T191
+    role: TARGET
+    dataType: numeric
+    startDate: '1960-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T192
+    name: T192
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T193
+    name: T193
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T194
+    name: T194
+    role: TARGET
+    dataType: numeric
+    startDate: '1950-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T195
+    name: T195
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T196
+    name: T196
+    role: TARGET
+    dataType: numeric
+    startDate: '1955-01-01T00:00:00Z'
+    endDate: '2001-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T197
+    name: T197
+    role: TARGET
+    dataType: numeric
+    startDate: '1950-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T198
+    name: T198
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T199
+    name: T199
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1989-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T200
+    name: T200
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1989-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T201
+    name: T201
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1989-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T202
+    name: T202
+    role: TARGET
+    dataType: numeric
+    startDate: '1948-01-01T00:00:00Z'
+    endDate: '1991-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T203
+    name: T203
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1989-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T204
+    name: T204
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1989-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T205
+    name: T205
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1989-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T206
+    name: T206
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T207
+    name: T207
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T208
+    name: T208
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T209
+    name: T209
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T210
+    name: T210
+    role: TARGET
+    dataType: numeric
+    startDate: '1953-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T211
+    name: T211
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T212
+    name: T212
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T213
+    name: T213
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T214
+    name: T214
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T215
+    name: T215
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T216
+    name: T216
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T217
+    name: T217
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T218
+    name: T218
+    role: TARGET
+    dataType: numeric
+    startDate: '1953-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T219
+    name: T219
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T220
+    name: T220
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T221
+    name: T221
+    role: TARGET
+    dataType: numeric
+    startDate: '1958-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T222
+    name: T222
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T223
+    name: T223
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T224
+    name: T224
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T225
+    name: T225
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T226
+    name: T226
+    role: TARGET
+    dataType: numeric
+    startDate: '1950-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T227
+    name: T227
+    role: TARGET
+    dataType: numeric
+    startDate: '1950-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T228
+    name: T228
+    role: TARGET
+    dataType: numeric
+    startDate: '1950-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T229
+    name: T229
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T230
+    name: T230
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T231
+    name: T231
+    role: TARGET
+    dataType: numeric
+    startDate: '1955-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T232
+    name: T232
+    role: TARGET
+    dataType: numeric
+    startDate: '1950-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T233
+    name: T233
+    role: TARGET
+    dataType: numeric
+    startDate: '1950-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T234
+    name: T234
+    role: TARGET
+    dataType: numeric
+    startDate: '1950-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T235
+    name: T235
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T236
+    name: T236
+    role: TARGET
+    dataType: numeric
+    startDate: '1950-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T237
+    name: T237
+    role: TARGET
+    dataType: numeric
+    startDate: '1950-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T238
+    name: T238
+    role: TARGET
+    dataType: numeric
+    startDate: '1950-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T239
+    name: T239
+    role: TARGET
+    dataType: numeric
+    startDate: '1950-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T240
+    name: T240
+    role: TARGET
+    dataType: numeric
+    startDate: '1950-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T241
+    name: T241
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T242
+    name: T242
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T243
+    name: T243
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T244
+    name: T244
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T245
+    name: T245
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T246
+    name: T246
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T247
+    name: T247
+    role: TARGET
+    dataType: numeric
+    startDate: '1961-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T248
+    name: T248
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T249
+    name: T249
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T250
+    name: T250
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T251
+    name: T251
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T252
+    name: T252
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T253
+    name: T253
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T254
+    name: T254
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1991-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T255
+    name: T255
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T256
+    name: T256
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T257
+    name: T257
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T258
+    name: T258
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T259
+    name: T259
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T260
+    name: T260
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T261
+    name: T261
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T262
+    name: T262
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T263
+    name: T263
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T264
+    name: T264
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T265
+    name: T265
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T266
+    name: T266
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T267
+    name: T267
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T268
+    name: T268
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1991-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T269
+    name: T269
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T270
+    name: T270
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T271
+    name: T271
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T272
+    name: T272
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T273
+    name: T273
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T274
+    name: T274
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T275
+    name: T275
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T276
+    name: T276
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T277
+    name: T277
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T278
+    name: T278
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T279
+    name: T279
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T280
+    name: T280
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T281
+    name: T281
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T282
+    name: T282
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1991-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T283
+    name: T283
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T284
+    name: T284
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T285
+    name: T285
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T286
+    name: T286
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T287
+    name: T287
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T288
+    name: T288
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T289
+    name: T289
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T290
+    name: T290
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T291
+    name: T291
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T292
+    name: T292
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T293
+    name: T293
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T294
+    name: T294
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T295
+    name: T295
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T296
+    name: T296
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1991-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T297
+    name: T297
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T298
+    name: T298
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T299
+    name: T299
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T300
+    name: T300
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T301
+    name: T301
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T302
+    name: T302
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T303
+    name: T303
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T304
+    name: T304
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T305
+    name: T305
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T306
+    name: T306
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T307
+    name: T307
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T308
+    name: T308
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T309
+    name: T309
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T310
+    name: T310
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1991-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T311
+    name: T311
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T312
+    name: T312
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T313
+    name: T313
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T314
+    name: T314
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T315
+    name: T315
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T316
+    name: T316
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T317
+    name: T317
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T318
+    name: T318
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T319
+    name: T319
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T320
+    name: T320
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T321
+    name: T321
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T322
+    name: T322
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T323
+    name: T323
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1991-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T324
+    name: T324
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T325
+    name: T325
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T326
+    name: T326
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T327
+    name: T327
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T328
+    name: T328
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T329
+    name: T329
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T330
+    name: T330
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T331
+    name: T331
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T332
+    name: T332
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T333
+    name: T333
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T334
+    name: T334
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T335
+    name: T335
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T336
+    name: T336
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T337
+    name: T337
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T338
+    name: T338
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T339
+    name: T339
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T340
+    name: T340
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T341
+    name: T341
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T342
+    name: T342
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1987-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T343
+    name: T343
+    role: TARGET
+    dataType: numeric
+    startDate: '1963-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T344
+    name: T344
+    role: TARGET
+    dataType: numeric
+    startDate: '1963-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T345
+    name: T345
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T346
+    name: T346
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T347
+    name: T347
+    role: TARGET
+    dataType: numeric
+    startDate: '1959-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T348
+    name: T348
+    role: TARGET
+    dataType: numeric
+    startDate: '1959-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T349
+    name: T349
+    role: TARGET
+    dataType: numeric
+    startDate: '1959-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T350
+    name: T350
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T351
+    name: T351
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T352
+    name: T352
+    role: TARGET
+    dataType: numeric
+    startDate: '1961-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T353
+    name: T353
+    role: TARGET
+    dataType: numeric
+    startDate: '1961-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T354
+    name: T354
+    role: TARGET
+    dataType: numeric
+    startDate: '1961-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T355
+    name: T355
+    role: TARGET
+    dataType: numeric
+    startDate: '1961-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T356
+    name: T356
+    role: TARGET
+    dataType: numeric
+    startDate: '1961-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T357
+    name: T357
+    role: TARGET
+    dataType: numeric
+    startDate: '1961-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T358
+    name: T358
+    role: TARGET
+    dataType: numeric
+    startDate: '1961-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T359
+    name: T359
+    role: TARGET
+    dataType: numeric
+    startDate: '1961-01-01T00:00:00Z'
+    endDate: '1988-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T360
+    name: T360
+    role: TARGET
+    dataType: numeric
+    startDate: '1961-01-01T00:00:00Z'
+    endDate: '1988-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T361
+    name: T361
+    role: TARGET
+    dataType: numeric
+    startDate: '1961-01-01T00:00:00Z'
+    endDate: '1988-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T362
+    name: T362
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T363
+    name: T363
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T364
+    name: T364
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T365
+    name: T365
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T366
+    name: T366
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1988-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T367
+    name: T367
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T368
+    name: T368
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T369
+    name: T369
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T370
+    name: T370
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T371
+    name: T371
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T372
+    name: T372
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T373
+    name: T373
+    role: TARGET
+    dataType: numeric
+    startDate: '1968-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T374
+    name: T374
+    role: TARGET
+    dataType: numeric
+    startDate: '1949-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T375
+    name: T375
+    role: TARGET
+    dataType: numeric
+    startDate: '1949-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T376
+    name: T376
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1990-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T377
+    name: T377
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T378
+    name: T378
+    role: TARGET
+    dataType: numeric
+    startDate: '1963-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T379
+    name: T379
+    role: TARGET
+    dataType: numeric
+    startDate: '1949-01-01T00:00:00Z'
+    endDate: '1973-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T380
+    name: T380
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T381
+    name: T381
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T382
+    name: T382
+    role: TARGET
+    dataType: numeric
+    startDate: '1968-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T383
+    name: T383
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T384
+    name: T384
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1990-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T385
+    name: T385
+    role: TARGET
+    dataType: numeric
+    startDate: '1972-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T386
+    name: T386
+    role: TARGET
+    dataType: numeric
+    startDate: '1969-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T387
+    name: T387
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T388
+    name: T388
+    role: TARGET
+    dataType: numeric
+    startDate: '1972-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T389
+    name: T389
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T390
+    name: T390
+    role: TARGET
+    dataType: numeric
+    startDate: '1948-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T391
+    name: T391
+    role: TARGET
+    dataType: numeric
+    startDate: '1948-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T392
+    name: T392
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T393
+    name: T393
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T394
+    name: T394
+    role: TARGET
+    dataType: numeric
+    startDate: '1948-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T395
+    name: T395
+    role: TARGET
+    dataType: numeric
+    startDate: '1948-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T396
+    name: T396
+    role: TARGET
+    dataType: numeric
+    startDate: '1948-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T397
+    name: T397
+    role: TARGET
+    dataType: numeric
+    startDate: '1954-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T398
+    name: T398
+    role: TARGET
+    dataType: numeric
+    startDate: '1972-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T399
+    name: T399
+    role: TARGET
+    dataType: numeric
+    startDate: '1973-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T400
+    name: T400
+    role: TARGET
+    dataType: numeric
+    startDate: '1968-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T401
+    name: T401
+    role: TARGET
+    dataType: numeric
+    startDate: '1948-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T402
+    name: T402
+    role: TARGET
+    dataType: numeric
+    startDate: '1948-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T403
+    name: T403
+    role: TARGET
+    dataType: numeric
+    startDate: '1948-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T404
+    name: T404
+    role: TARGET
+    dataType: numeric
+    startDate: '1948-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T405
+    name: T405
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T406
+    name: T406
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T407
+    name: T407
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T408
+    name: T408
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T409
+    name: T409
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T410
+    name: T410
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T411
+    name: T411
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T412
+    name: T412
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T413
+    name: T413
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T414
+    name: T414
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T415
+    name: T415
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T416
+    name: T416
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T417
+    name: T417
+    role: TARGET
+    dataType: numeric
+    startDate: '1964-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T418
+    name: T418
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T419
+    name: T419
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T420
+    name: T420
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T421
+    name: T421
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T422
+    name: T422
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T423
+    name: T423
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T424
+    name: T424
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T425
+    name: T425
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T426
+    name: T426
+    role: TARGET
+    dataType: numeric
+    startDate: '1948-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T427
+    name: T427
+    role: TARGET
+    dataType: numeric
+    startDate: '1947-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T428
+    name: T428
+    role: TARGET
+    dataType: numeric
+    startDate: '1949-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T429
+    name: T429
+    role: TARGET
+    dataType: numeric
+    startDate: '1949-01-01T00:00:00Z'
+    endDate: '1989-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T430
+    name: T430
+    role: TARGET
+    dataType: numeric
+    startDate: '1949-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T431
+    name: T431
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T432
+    name: T432
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T433
+    name: T433
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T434
+    name: T434
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T435
+    name: T435
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T436
+    name: T436
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T437
+    name: T437
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T438
+    name: T438
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T439
+    name: T439
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T440
+    name: T440
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T441
+    name: T441
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T442
+    name: T442
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T443
+    name: T443
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T444
+    name: T444
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T445
+    name: T445
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T446
+    name: T446
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T447
+    name: T447
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T448
+    name: T448
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T449
+    name: T449
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T450
+    name: T450
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T451
+    name: T451
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T452
+    name: T452
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T453
+    name: T453
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T454
+    name: T454
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T455
+    name: T455
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T456
+    name: T456
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T457
+    name: T457
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T458
+    name: T458
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T459
+    name: T459
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T460
+    name: T460
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T461
+    name: T461
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T462
+    name: T462
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T463
+    name: T463
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T464
+    name: T464
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T465
+    name: T465
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T466
+    name: T466
+    role: TARGET
+    dataType: numeric
+    startDate: '1959-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T467
+    name: T467
+    role: TARGET
+    dataType: numeric
+    startDate: '1959-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T468
+    name: T468
+    role: TARGET
+    dataType: numeric
+    startDate: '1959-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T469
+    name: T469
+    role: TARGET
+    dataType: numeric
+    startDate: '1959-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T470
+    name: T470
+    role: TARGET
+    dataType: numeric
+    startDate: '1959-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T471
+    name: T471
+    role: TARGET
+    dataType: numeric
+    startDate: '1959-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T472
+    name: T472
+    role: TARGET
+    dataType: numeric
+    startDate: '1959-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T473
+    name: T473
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T474
+    name: T474
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T475
+    name: T475
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T476
+    name: T476
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T477
+    name: T477
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T478
+    name: T478
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T479
+    name: T479
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T480
+    name: T480
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T481
+    name: T481
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T482
+    name: T482
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T483
+    name: T483
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T484
+    name: T484
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T485
+    name: T485
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T486
+    name: T486
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T487
+    name: T487
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T488
+    name: T488
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T489
+    name: T489
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T490
+    name: T490
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T491
+    name: T491
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T492
+    name: T492
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T493
+    name: T493
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T494
+    name: T494
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T495
+    name: T495
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T496
+    name: T496
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T497
+    name: T497
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T498
+    name: T498
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T499
+    name: T499
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T500
+    name: T500
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T501
+    name: T501
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T502
+    name: T502
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T503
+    name: T503
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T504
+    name: T504
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T505
+    name: T505
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T506
+    name: T506
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T507
+    name: T507
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T508
+    name: T508
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T509
+    name: T509
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T510
+    name: T510
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T511
+    name: T511
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T512
+    name: T512
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T513
+    name: T513
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T514
+    name: T514
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T515
+    name: T515
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T516
+    name: T516
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T517
+    name: T517
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T518
+    name: T518
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T519
+    name: T519
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T520
+    name: T520
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T521
+    name: T521
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1990-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T522
+    name: T522
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T523
+    name: T523
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T524
+    name: T524
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T525
+    name: T525
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T526
+    name: T526
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T527
+    name: T527
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T528
+    name: T528
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T529
+    name: T529
+    role: TARGET
+    dataType: numeric
+    startDate: '1975-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T530
+    name: T530
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T531
+    name: T531
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T532
+    name: T532
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T533
+    name: T533
+    role: TARGET
+    dataType: numeric
+    startDate: '1970-01-01T00:00:00Z'
+    endDate: '1994-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T534
+    name: T534
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T535
+    name: T535
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T536
+    name: T536
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T537
+    name: T537
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T538
+    name: T538
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T539
+    name: T539
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T540
+    name: T540
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T541
+    name: T541
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1990-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T542
+    name: T542
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T543
+    name: T543
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T544
+    name: T544
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T545
+    name: T545
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T546
+    name: T546
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T547
+    name: T547
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T548
+    name: T548
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T549
+    name: T549
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T550
+    name: T550
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T551
+    name: T551
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1993-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T552
+    name: T552
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T553
+    name: T553
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T554
+    name: T554
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T555
+    name: T555
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T556
+    name: T556
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T557
+    name: T557
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T558
+    name: T558
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T559
+    name: T559
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T560
+    name: T560
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T561
+    name: T561
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T562
+    name: T562
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T563
+    name: T563
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T564
+    name: T564
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T565
+    name: T565
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T566
+    name: T566
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T567
+    name: T567
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T568
+    name: T568
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T569
+    name: T569
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T570
+    name: T570
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T571
+    name: T571
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T572
+    name: T572
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T573
+    name: T573
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T574
+    name: T574
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T575
+    name: T575
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T576
+    name: T576
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T577
+    name: T577
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T578
+    name: T578
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T579
+    name: T579
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T580
+    name: T580
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T581
+    name: T581
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T582
+    name: T582
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T583
+    name: T583
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T584
+    name: T584
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T585
+    name: T585
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T586
+    name: T586
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T587
+    name: T587
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T588
+    name: T588
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T589
+    name: T589
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T590
+    name: T590
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T591
+    name: T591
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T592
+    name: T592
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T593
+    name: T593
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T594
+    name: T594
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T595
+    name: T595
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T596
+    name: T596
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T597
+    name: T597
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T598
+    name: T598
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T599
+    name: T599
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T600
+    name: T600
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T601
+    name: T601
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T602
+    name: T602
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T603
+    name: T603
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T604
+    name: T604
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T605
+    name: T605
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T606
+    name: T606
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T607
+    name: T607
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T608
+    name: T608
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T609
+    name: T609
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T610
+    name: T610
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T611
+    name: T611
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T612
+    name: T612
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T613
+    name: T613
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T614
+    name: T614
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T615
+    name: T615
+    role: TARGET
+    dataType: numeric
+    startDate: '1971-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T616
+    name: T616
+    role: TARGET
+    dataType: numeric
+    startDate: '1973-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T617
+    name: T617
+    role: TARGET
+    dataType: numeric
+    startDate: '1973-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T618
+    name: T618
+    role: TARGET
+    dataType: numeric
+    startDate: '1973-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T619
+    name: T619
+    role: TARGET
+    dataType: numeric
+    startDate: '1973-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T620
+    name: T620
+    role: TARGET
+    dataType: numeric
+    startDate: '1973-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T621
+    name: T621
+    role: TARGET
+    dataType: numeric
+    startDate: '1973-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T622
+    name: T622
+    role: TARGET
+    dataType: numeric
+    startDate: '1973-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T623
+    name: T623
+    role: TARGET
+    dataType: numeric
+    startDate: '1973-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T624
+    name: T624
+    role: TARGET
+    dataType: numeric
+    startDate: '1973-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T625
+    name: T625
+    role: TARGET
+    dataType: numeric
+    startDate: '1973-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T626
+    name: T626
+    role: TARGET
+    dataType: numeric
+    startDate: '1973-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T627
+    name: T627
+    role: TARGET
+    dataType: numeric
+    startDate: '1973-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T628
+    name: T628
+    role: TARGET
+    dataType: numeric
+    startDate: '1973-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T629
+    name: T629
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T630
+    name: T630
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T631
+    name: T631
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T632
+    name: T632
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T633
+    name: T633
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T634
+    name: T634
+    role: TARGET
+    dataType: numeric
+    startDate: '1974-01-01T00:00:00Z'
+    endDate: '1995-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T635
+    name: T635
+    role: TARGET
+    dataType: numeric
+    startDate: '1882-01-01T00:00:00Z'
+    endDate: '1918-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T636
+    name: T636
+    role: TARGET
+    dataType: numeric
+    startDate: '1918-01-01T00:00:00Z'
+    endDate: '1954-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T637
+    name: T637
+    role: TARGET
+    dataType: numeric
+    startDate: '1956-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T638
+    name: T638
+    role: TARGET
+    dataType: numeric
+    startDate: '1882-01-01T00:00:00Z'
+    endDate: '1918-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T639
+    name: T639
+    role: TARGET
+    dataType: numeric
+    startDate: '1919-01-01T00:00:00Z'
+    endDate: '1955-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T640
+    name: T640
+    role: TARGET
+    dataType: numeric
+    startDate: '1955-01-01T00:00:00Z'
+    endDate: '1991-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T641
+    name: T641
+    role: TARGET
+    dataType: numeric
+    startDate: '1811-01-01T00:00:00Z'
+    endDate: '1846-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T642
+    name: T642
+    role: TARGET
+    dataType: numeric
+    startDate: '1847-01-01T00:00:00Z'
+    endDate: '1882-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T643
+    name: T643
+    role: TARGET
+    dataType: numeric
+    startDate: '1883-01-01T00:00:00Z'
+    endDate: '1918-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T644
+    name: T644
+    role: TARGET
+    dataType: numeric
+    startDate: '1919-01-01T00:00:00Z'
+    endDate: '1954-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  - id: m3_yearly_dataset__T645
+    name: T645
+    role: TARGET
+    dataType: numeric
+    startDate: '1955-01-01T00:00:00Z'
+    endDate: '1992-01-01T00:00:00Z'
+    hasGaps: false
+    gapPercentage: 0.0
+    dataQualityScore: 1.0
+  createdAt: '2025-08-25T23:51:45.684552Z'
+Scenario:
+  id: scenario-m3_yearly_dataset-001
+  name: M3_Yearly_Dataset Forecast Scenario
+  createdAt: '2025-08-25T23:51:45.684552Z'
+  updatedAt: '2025-09-04T23:51:45.684552Z'
+  horizon:
+  - horizonType: TRAINING
+    startDate: 1811-01-01T00:00:00+00:00Z
+    endDate: 2000-12-29T00:00:00+00:00Z
+  - horizonType: VALIDATION
+    startDate: 2000-12-30T00:00:00+00:00Z
+    endDate: 2000-12-30T00:00:00+00:00Z
+  - horizonType: TEST
+    startDate: 2000-12-31T00:00:00+00:00Z
+    endDate: 2001-01-01T00:00:00+00:00Z
+  confidenceLevel: 0.95
+  baseTimeSeries: ts-m3_yearly_dataset-001
+  forecastingModel: model-m3_yearly_dataset-001
+  variables: single_variable_id
+  adjustments: []
+  status: DRAFT
