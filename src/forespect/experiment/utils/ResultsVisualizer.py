@@ -106,8 +106,8 @@ class ResultsVisualizer:
         sns.despine()
         plt.tight_layout()
         plt.show()
-        artefact_boxplot_dir = Path("src/../documentation/artefacts/box_plot.png")
-        plt.savefig(artefact_boxplot_dir)
+        # artefact_boxplot_dir = Path("src/../documentation/artefacts/box_plot.png")
+        # plt.savefig(artefact_boxplot_dir)
 
         # --- VIOLIN PLOT ---
         plt.figure(figsize=(5, 4), dpi=300)
@@ -132,6 +132,11 @@ class ResultsVisualizer:
         plt.tight_layout()
         plt.show()
         artefact_violin_plot_dir = Path(
-            "src/../documentation/artefacts/violin_plot.png"
+            "src/../documentation/artefacts/violin_plot.pdf"
         )
         plt.savefig(artefact_violin_plot_dir)
+
+
+if __name__ == "__main__":
+    visualizer = ResultsVisualizer([],[])
+    visualizer.rq2_results_visualizer()
